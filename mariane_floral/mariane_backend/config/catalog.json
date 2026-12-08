@@ -1,0 +1,177 @@
+{
+  "currency": "USD",
+  "instructions": "Configura stem_price_usd (precio por tallo), bunch_price_usd (precio por ramo), stems_per_bunch (número de tallos por ramo) e iva_applicable para cada variedad. Los pedidos mayoristas siempre se reciben como cotización y no usan precios automáticos. Comprueba que cada clave coincida exactamente con el id del producto en script.js. No se han inventado precios ni tratamiento tributario.",
+  "products": {
+    "brighton": {
+      "name_es": "Brighton",
+      "name_en": "Brighton",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "high-magic": {
+      "name_es": "High & Magic",
+      "name_en": "High & Magic",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "magic-time": {
+      "name_es": "Magic Time",
+      "name_en": "Magic Time",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "paloma": {
+      "name_es": "Paloma",
+      "name_en": "Paloma",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "pink-floy": {
+      "name_es": "Pink Floyd",
+      "name_en": "Pink Floyd",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "mondial": {
+      "name_es": "Mondial",
+      "name_en": "Mondial",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "be-sweet": {
+      "name_es": "Be Sweet",
+      "name_en": "Be Sweet",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "salma": {
+      "name_es": "Salma",
+      "name_en": "Salma",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "mandala": {
+      "name_es": "Mandala",
+      "name_en": "Mandala",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "candeligh": {
+      "name_es": "Candeligh",
+      "name_en": "Candeligh",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "nina": {
+      "name_es": "Nina",
+      "name_en": "Nina",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "explorer": {
+      "name_es": "Explorer",
+      "name_en": "Explorer",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "freedom": {
+      "name_es": "Freedom",
+      "name_en": "Freedom",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-14": {
+      "name_es": "Variedad 14",
+      "name_en": "Variety 14",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-15": {
+      "name_es": "Variedad 15",
+      "name_en": "Variety 15",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-16": {
+      "name_es": "Variedad 16",
+      "name_en": "Variety 16",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-17": {
+      "name_es": "Variedad 17",
+      "name_en": "Variety 17",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-18": {
+      "name_es": "Variedad 18",
+      "name_en": "Variety 18",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    },
+    "flower-19": {
+      "name_es": "Variedad 19",
+      "name_en": "Variety 19",
+      "iva_applicable": null,
+      "active": true,
+      "stem_price_usd": null,
+      "bunch_price_usd": null,
+      "stems_per_bunch": null
+    }
+  }
+}

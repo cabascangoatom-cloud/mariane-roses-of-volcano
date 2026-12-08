@@ -1,0 +1,2413 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171317">
+
+    <meta
+        name="description"
+        content="MARIANE Roses of Volcano — floral. Rosas ecuatorianas para pedidos especiales, venta minorista y cotizaciones mayoristas."
+    >
+
+    <title>MARIANE | Roses of Volcano — floral</title>
+
+    <!-- TIPOGRAFÍAS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- VIDEO Y ARCHIVOS PRINCIPALES -->
+
+    <link
+        rel="preload"
+        as="video"
+        href="./videos/rosas-portada.mp4"
+        type="video/mp4"
+    >
+
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+
+</head>
+
+<body class="welcome-active">
+
+
+    <!-- =============================================
+         FONDO FLORAL GLOBAL
+    ============================================== -->
+
+    <div class="global-floral-background" aria-hidden="true">
+
+        <img
+            src="./mariane-marco-verde.png"
+            alt=""
+            class="global-floral-image"
+        >
+
+        <div class="background-shade"></div>
+
+    </div>
+
+
+    <!-- =============================================
+         PÉTALOS ANIMADOS
+    ============================================== -->
+
+    <div
+        class="petal-layer"
+        id="petalLayer"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =============================================
+         BIENVENIDA MARIANE
+    ============================================== -->
+
+    <section
+        class="welcome-screen"
+        id="mfWelcomeScreen"
+        aria-label="Bienvenida a MARIANE"
+    >
+
+        <div
+            class="welcome-floral-frame"
+            aria-hidden="true"
+        ></div>
+
+
+        <div class="welcome-card">
+
+            <p
+                class="welcome-overline"
+                data-es="ECUADOR · COLECCIÓN FLORAL"
+                data-en="ECUADOR · FLORAL COLLECTION"
+            >
+                ECUADOR · COLECCIÓN FLORAL
+            </p>
+
+
+            <!-- LOGOTIPO TRANSPARENTE -->
+
+            <div class="welcome-logo-wrap">
+
+                <img
+                    src="./logo-mariane-transparente.png"
+                    alt="MARIANE Roses of Volcano — floral"
+                    class="welcome-logo original-logo"
+                >
+
+                <div class="logo-fallback" hidden>
+
+                    <span class="fallback-name">
+                        MARIANE
+                    </span>
+
+                    <span class="fallback-subtitle">
+                        Roses of Volcano — floral
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEPARADOR FLORAL -->
+
+            <div class="welcome-divider" aria-hidden="true">
+                <span></span>
+                <i>❦</i>
+                <span></span>
+            </div>
+
+
+            <!-- PRESENTACIÓN -->
+
+            <p
+                class="welcome-description"
+                data-es="Es un placer recibirle en nuestro espacio. Le invitamos a descubrir la belleza, distinción y delicadeza de nuestras rosas."
+                data-en="It is a pleasure to welcome you. Discover the beauty, distinction and delicate character of our roses."
+            >
+                Es un placer recibirle en nuestro espacio.
+                Le invitamos a descubrir la belleza, distinción
+                y delicadeza de nuestras rosas.
+            </p>
+
+
+            <!-- BOTÓN DE INGRESO -->
+
+            <button
+                class="enter-button"
+                type="button"
+                data-mf-enter
+            >
+
+                <span data-es="INGRESAR" data-en="ENTER">
+                    INGRESAR
+                </span>
+
+                <span class="enter-arrow" aria-hidden="true">
+                    ↗
+                </span>
+
+            </button>
+
+
+            <!-- FIRMA -->
+
+            <p
+                class="welcome-signature"
+                data-es="EXCELENCIA · CALIDAD · DISTINCIÓN"
+                data-en="EXCELLENCE · QUALITY · DISTINCTION"
+            >
+                EXCELENCIA · CALIDAD · DISTINCIÓN
+            </p>
+
+        </div>
+
+
+        <!-- PIE DE BIENVENIDA -->
+
+        <div class="welcome-bottom">
+            <span>MARIANE FLORAL</span>
+            <span>ROSES OF VOLCANO</span>
+        </div>
+
+    </section>
+
+
+    <!-- =============================================
+         TRANSICIÓN FLORAL
+    ============================================== -->
+
+    <div
+        class="bloom-transition"
+        id="mfTransitionFlower"
+        aria-hidden="true"
+    >
+
+        <span class="bloom-petal petal-one"></span>
+        <span class="bloom-petal petal-two"></span>
+        <span class="bloom-petal petal-three"></span>
+        <span class="bloom-petal petal-four"></span>
+        <span class="bloom-petal petal-five"></span>
+        <span class="bloom-petal petal-six"></span>
+
+        <span class="bloom-center"></span>
+
+    </div>
+
+
+    <!-- =============================================
+         ENCABEZADO MARIANE ESTILO EDITORIAL
+    ============================================== -->
+
+    <header class="site-header" id="top">
+
+        <!-- PRIMERA FILA -->
+
+        <div class="header-topline">
+
+            <!-- IDIOMA -->
+
+            <div class="header-language">
+
+                <span class="language-globe" aria-hidden="true">
+                    ◎
+                </span>
+
+                <button
+                    class="language-switch"
+                    id="languageSwitch"
+                    type="button"
+                    aria-label="Cambiar idioma"
+                >
+                    EN
+                </button>
+
+            </div>
+
+
+            <!-- LOGOTIPO TRANSPARENTE CENTRADO -->
+
+            <a
+                class="brand"
+                href="#top"
+                aria-label="MARIANE, inicio"
+            >
+
+                <img
+                    src="./logo-mariane-transparente.png"
+                    alt="MARIANE Roses of Volcano — floral"
+                    class="header-logo original-logo"
+                >
+
+                <span class="logo-fallback header-logo-fallback" hidden>
+
+                    <span class="fallback-name">
+                        MARIANE
+                    </span>
+
+                    <span class="fallback-subtitle">
+                        Roses of Volcano — floral
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <!-- ACCIONES DERECHAS -->
+
+            <div class="header-right">
+
+                <a
+                    href="#coleccion"
+                    class="header-search"
+                    data-es="⌕ BUSCAR"
+                    data-en="⌕ SEARCH"
+                >
+                    ⌕ BUSCAR
+                </a>
+
+                <button
+                    class="cart-trigger"
+                    id="openCart"
+                    type="button"
+                    aria-label="Abrir mi pedido"
+                >
+
+                    <span aria-hidden="true">♡</span>
+
+                    <span data-es="Mi pedido" data-en="My order">
+                        Mi pedido
+                    </span>
+
+                    <b id="cartCount">0</b>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEGUNDA FILA: NAVEGACIÓN -->
+
+       
+<nav class="main-navigation" aria-label="Navegación principal">
+
+    <!-- INICIO -->
+
+    <div class="nav-item">
+        <a href="#inicio" data-es="INICIO" data-en="HOME">INICIO</a>
+    </div>
+
+    <!-- CATÁLOGO -->
+
+    <div class="nav-item">
+        <a href="#coleccion" data-es="CATÁLOGO" data-en="COLLECTION">CATÁLOGO</a>
+    </div>
+
+
+    <!-- EXPERIENCIA -->
+
+    <div class="nav-item nav-item-mega">
+
+        <a href="#inspiracion"
+           data-es="EXPERIENCIA"
+           data-en="EXPERIENCE">
+            EXPERIENCIA
+        </a>
+
+        <button class="mega-toggle" type="button"
+            aria-label="Abrir menú de experiencia"
+            aria-expanded="false">
+            ⌄
+        </button>
+
+        <div class="mega-menu" id="mega-experiencia">
+
+            <div class="mega-menu-inner">
+
+                <div class="mega-menu-heading">
+                    <span data-es="DESCUBRA MARIANE" data-en="DISCOVER MARIANE">
+                        DESCUBRA MARIANE
+                    </span>
+
+                    <h2 data-es="Un universo de rosas" data-en="A world of roses">
+                        Un universo de rosas
+                    </h2>
+
+                    <p data-es="Explore colores, variedades y la belleza de nuestras rosas ecuatorianas."
+                       data-en="Explore colors, varieties and the beauty of our Ecuadorian roses.">
+                        Explore colores, variedades y la belleza de nuestras rosas ecuatorianas.
+                    </p>
+
+                    <a href="#inspiracion" class="mega-main-link"
+                       data-es="DESCUBRIR EXPERIENCIA ↗"
+                       data-en="DISCOVER EXPERIENCE ↗">
+                        DESCUBRIR EXPERIENCIA ↗
+                    </a>
+                </div>
+
+                <a href="#coleccion" class="mega-card">
+                    <img src="./imagenes-rosas/brighton.jpg" alt="Rosa Brighton">
+                    <span data-es="01 · COLORES" data-en="01 · COLORS">01 · COLORES</span>
+                    <h3 data-es="Una paleta natural" data-en="A natural palette">
+                        Una paleta natural
+                    </h3>
+                </a>
+
+                <a href="#coleccion" class="mega-card">
+                    <img src="./imagenes-rosas/high-magic.jpg" alt="Rosa High Magic">
+                    <span data-es="02 · VARIEDADES" data-en="02 · VARIETIES">02 · VARIEDADES</span>
+                    <h3 data-es="Personalidad en cada flor" data-en="Character in every flower">
+                        Personalidad en cada flor
+                    </h3>
+                </a>
+
+                <a href="#coleccion" class="mega-card">
+                    <img src="./imagenes-rosas/magic-time.jpg" alt="Rosa Magic Time">
+                    <span data-es="03 · COLECCIÓN" data-en="03 · COLLECTION">03 · COLECCIÓN</span>
+                    <h3 data-es="Encuentre su favorita" data-en="Find your favorite">
+                        Encuentre su favorita
+                    </h3>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CALIDAD -->
+
+    <div class="nav-item nav-item-mega">
+
+        <a href="#calidad" data-es="CALIDAD" data-en="QUALITY">
+            CALIDAD
+        </a>
+
+        <button class="mega-toggle" type="button"
+            aria-label="Abrir menú de calidad"
+            aria-expanded="false">
+            ⌄
+        </button>
+
+        <div class="mega-menu" id="mega-calidad">
+
+            <div class="mega-menu-inner">
+
+                <div class="mega-menu-heading">
+
+                    <span data-es="NUESTRO COMPROMISO" data-en="OUR COMMITMENT">
+                        NUESTRO COMPROMISO
+                    </span>
+
+                    <h2 data-es="La belleza está en cada detalle"
+                        data-en="Beauty is in every detail">
+                        La belleza está en cada detalle
+                    </h2>
+
+                    <p data-es="Conozca nuestra visión de frescura, selección y presentación floral."
+                       data-en="Discover our approach to freshness, selection and floral presentation.">
+                        Conozca nuestra visión de frescura, selección y presentación floral.
+                    </p>
+
+                    <a href="#calidad" class="mega-main-link"
+                       data-es="CONOCER NUESTRA CALIDAD ↗"
+                       data-en="DISCOVER OUR QUALITY ↗">
+                        CONOCER NUESTRA CALIDAD ↗
+                    </a>
+
+                </div>
+
+                <a href="#calidad" class="mega-card">
+                    <img src="./imagenes-rosas/freedom.jpg" alt="Rosa Freedom">
+                    <span>01 · SELECCIÓN</span>
+                    <h3 data-es="Selección floral" data-en="Floral selection">
+                        Selección floral
+                    </h3>
+                </a>
+
+                <a href="#calidad" class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1548586196-aa5803b77379?auto=format&fit=crop&w=900&q=85"
+                         alt="Rosas frescas">
+                    <span>02 · FRESCURA</span>
+                    <h3 data-es="Cuidado de cada rosa" data-en="Care for every rose">
+                        Cuidado de cada rosa
+                    </h3>
+                </a>
+
+                <a href="#calidad" class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1581941445964-cf33b7328966?auto=format&fit=crop&w=900&q=85"
+                         alt="Presentación floral">
+                    <span>03 · DISTINCIÓN</span>
+                    <h3 data-es="Belleza en la presentación" data-en="Beauty in presentation">
+                        Belleza en la presentación
+                    </h3>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SOBRE MARIANE -->
+
+    <div class="nav-item nav-item-mega">
+
+        <a href="#historia"
+           data-es="SOBRE MARIANE"
+           data-en="ABOUT MARIANE">
+            SOBRE MARIANE
+        </a>
+
+        <button class="mega-toggle" type="button"
+            aria-label="Abrir menú sobre MARIANE"
+            aria-expanded="false">
+            ⌄
+        </button>
+
+        <div class="mega-menu" id="mega-historia">
+
+            <div class="mega-menu-inner mega-about">
+
+                <div class="mega-about-brand">
+
+                    <img src="./logo-mariane-transparente.png"
+                         alt="Logotipo MARIANE">
+
+                    <span>ROSES OF VOLCANO — FLORAL</span>
+
+                </div>
+
+                <div class="mega-menu-heading">
+
+                    <span data-es="NUESTRA IDENTIDAD" data-en="OUR IDENTITY">
+                        NUESTRA IDENTIDAD
+                    </span>
+
+                    <h2 data-es="Una marca floral ecuatoriana"
+                        data-en="An Ecuadorian floral brand">
+                        Una marca floral ecuatoriana
+                    </h2>
+
+                    <p data-es="Celebramos la belleza de las rosas ecuatorianas con una visión de calidad, distinción y proyección internacional."
+                       data-en="We celebrate the beauty of Ecuadorian roses with a vision of quality, distinction and international reach.">
+                        Celebramos la belleza de las rosas ecuatorianas con una visión de calidad, distinción y proyección internacional.
+                    </p>
+
+                    <a href="#historia" class="mega-main-link"
+                       data-es="CONOCER NUESTRA HISTORIA ↗"
+                       data-en="DISCOVER OUR STORY ↗">
+                        CONOCER NUESTRA HISTORIA ↗
+                    </a>
+
+                </div>
+
+                <div class="mega-link-list">
+
+                    <a href="#historia">
+                        <span>01</span>
+                        <span data-es="Nuestra historia" data-en="Our story">Nuestra historia</span>
+                        <b>↗</b>
+                    </a>
+
+                    <a href="#calidad">
+                        <span>02</span>
+                        <span data-es="Nuestro compromiso" data-en="Our commitment">Nuestro compromiso</span>
+                        <b>↗</b>
+                    </a>
+
+                    <a href="#coleccion">
+                        <span>03</span>
+                        <span data-es="Nuestra colección" data-en="Our collection">Nuestra colección</span>
+                        <b>↗</b>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTACTO -->
+
+    <div class="nav-item nav-item-mega">
+
+        <a href="#contacto" data-es="CONTACTO" data-en="CONTACT">
+            CONTACTO
+        </a>
+
+        <button class="mega-toggle" type="button"
+            aria-label="Abrir menú de contacto"
+            aria-expanded="false">
+            ⌄
+        </button>
+
+        <div class="mega-menu" id="mega-contacto">
+
+            <div class="mega-menu-inner mega-contact">
+
+                <div class="mega-menu-heading">
+
+                    <span data-es="ESTAMOS PARA ATENDERLE" data-en="WE ARE HERE TO HELP">
+                        ESTAMOS PARA ATENDERLE
+                    </span>
+
+                    <h2 data-es="Conversemos de su próximo pedido"
+                        data-en="Let's discuss your next order">
+                        Conversemos de su próximo pedido
+                    </h2>
+
+                    <p data-es="Nuestro equipo está disponible para atender sus consultas y solicitudes comerciales."
+                       data-en="Our team is available to assist with your questions and business inquiries.">
+                        Nuestro equipo está disponible para atender sus consultas y solicitudes comerciales.
+                    </p>
+
+                </div>
+
+
+                <a class="mega-contact-card"
+                   href="https://wa.me/593988897966"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="mega-contact-icon">◉</span>
+
+                    <span data-es="ATENCIÓN DIRECTA" data-en="DIRECT SUPPORT">
+                        ATENCIÓN DIRECTA
+                    </span>
+
+                    <h3>WhatsApp</h3>
+
+                    <p data-es="Comuníquese con MARIANE directamente."
+                       data-en="Contact MARIANE directly.">
+                        Comuníquese con MARIANE directamente.
+                    </p>
+
+                    <b data-es="INICIAR CONVERSACIÓN ↗"
+                       data-en="START CONVERSATION ↗">
+                        INICIAR CONVERSACIÓN ↗
+                    </b>
+
+                </a>
+
+
+                <a class="mega-contact-card"
+                   href="mailto:marianacabascango@hotmail.com">
+
+                    <span class="mega-contact-icon">✉</span>
+
+                    <span data-es="CONSULTAS" data-en="INQUIRIES">
+                        CONSULTAS
+                    </span>
+
+                    <h3 data-es="Correo electrónico" data-en="Email">
+                        Correo electrónico
+                    </h3>
+
+                    <p>marianacabascango@hotmail.com</p>
+
+                    <b data-es="ESCRIBIR CORREO ↗"
+                       data-en="SEND EMAIL ↗">
+                        ESCRIBIR CORREO ↗
+                    </b>
+
+                </a>
+
+
+                <a class="mega-contact-card" href="#pedidos">
+
+                    <span class="mega-contact-icon">✧</span>
+
+                    <span data-es="VENTAS" data-en="SALES">
+                        VENTAS
+                    </span>
+
+                    <h3 data-es="Pedidos y cotizaciones" data-en="Orders and quotations">
+                        Pedidos y cotizaciones
+                    </h3>
+
+                    <p data-es="Solicite información minorista o mayorista."
+                       data-en="Request retail or wholesale information.">
+                        Solicite información minorista o mayorista.
+                    </p>
+
+                    <b data-es="SOLICITAR COTIZACIÓN ↗"
+                       data-en="REQUEST A QUOTE ↗">
+                        SOLICITAR COTIZACIÓN ↗
+                    </b>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+    </header>
+
+
+    <!-- =============================================
+         CONTENIDO PRINCIPAL
+    ============================================== -->
+
+    <main>
+
+
+        <!-- =========================================
+             PORTADA CON VIDEO DE FONDO
+        ========================================== -->
+
+        <section class="hero content-panel" id="inicio">
+
+            <!-- VIDEO DE FONDO -->
+
+            <video
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+            >
+
+                <source
+                    src="./videos/rosas-portada.mp4"
+                    type="video/mp4"
+                >
+
+                Su navegador no puede reproducir este video.
+
+            </video>
+
+
+            <!-- CONTENIDO DE PORTADA -->
+
+            <div class="hero-inner reveal">
+
+                <p
+                    class="eyebrow"
+                    data-es="MARIANE · ROSES OF VOLCANO"
+                    data-en="MARIANE · ROSES OF VOLCANO"
+                >
+                    MARIANE · ROSES OF VOLCANO
+                </p>
+
+
+                <h1
+                    data-es="La frescura de una rosa,|en su máxima expresión."
+                    data-en="The freshness of a rose,|at its finest."
+                >
+                    La frescura de una rosa,<br>
+                    <i>en su máxima expresión.</i>
+                </h1>
+
+
+                <p
+                    class="hero-copy"
+                    data-es="Descubra nuestra selección de rosas frescas ecuatorianas, reconocidas por su belleza, color y delicadeza. Cada flor refleja la elegancia de la naturaleza y transforma cada ocasión en un momento especial."
+                    data-en="Discover our selection of fresh Ecuadorian roses, appreciated for their beauty, color and delicate character. Each flower reflects nature's elegance and transforms every occasion into a special moment."
+                >
+                    Descubra nuestra selección de rosas frescas ecuatorianas,
+                    reconocidas por su belleza, color y delicadeza. Cada flor
+                    refleja la elegancia de la naturaleza y transforma cada
+                    ocasión en un momento especial.
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <a
+                        class="gold-button"
+                        href="#coleccion"
+                        data-es="Descubrir nuestras rosas"
+                        data-en="Discover our roses"
+                    >
+                        Descubrir nuestras rosas <span>↗</span>
+                    </a>
+
+                    <a
+                        class="subtle-link"
+                        href="#contacto"
+                        data-es="Solicitar información"
+                        data-en="Request information"
+                    >
+                        Solicitar información <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <div class="hero-divider">
+                    <span></span>
+                    <i>✦</i>
+                    <span></span>
+                </div>
+
+
+                <p
+                    class="hero-motto"
+                    data-es="Rosas frescas que llevan la belleza de Ecuador a cada rincón del mundo."
+                    data-en="Fresh roses bringing the beauty of Ecuador to every corner of the world."
+                >
+                    Rosas frescas que llevan la belleza de Ecuador
+                    a cada rincón del mundo.
+                </p>
+
+
+                <p
+                    class="hero-categories"
+                    data-es="ROSAS FRESCAS · SELECCIÓN ESPECIAL · VENTA MINORISTA · MAYORISTA · EXPORTACIÓN"
+                    data-en="FRESH ROSES · SPECIAL SELECTION · RETAIL · WHOLESALE · EXPORT"
+                >
+                    ROSAS FRESCAS · SELECCIÓN ESPECIAL ·
+                    VENTA MINORISTA · MAYORISTA · EXPORTACIÓN
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             ESENCIA DE MARCA
+        ========================================== -->
+
+        <section
+            class="essence content-panel reveal"
+            aria-label="La esencia de MARIANE"
+        >
+
+            <p
+                class="eyebrow"
+                data-es="LA ESENCIA DE MARIANE"
+                data-en="THE ESSENCE OF MARIANE"
+            >
+                LA ESENCIA DE MARIANE
+            </p>
+
+
+            <h2
+                data-es="Distinción en cada <i>detalle</i>"
+                data-en="Distinction in every <i>detail</i>"
+            >
+                Distinción en cada <i>detalle</i>
+            </h2>
+
+
+            <div class="value-grid">
+
+                <article class="value-item">
+
+                    <span class="value-symbol" aria-hidden="true">
+                        ✧
+                    </span>
+
+                    <h3
+                        data-es="Selección cuidada"
+                        data-en="Careful selection"
+                    >
+                        Selección cuidada
+                    </h3>
+
+                    <p
+                        data-es="Atención al color, la presentación y la frescura."
+                        data-en="Attention to color, presentation and freshness."
+                    >
+                        Atención al color, la presentación y la frescura.
+                    </p>
+
+                </article>
+
+
+                <article class="value-item">
+
+                    <span class="value-symbol" aria-hidden="true">
+                        ❦
+                    </span>
+
+                    <h3
+                        data-es="Atención personalizada"
+                        data-en="Personal attention"
+                    >
+                        Atención personalizada
+                    </h3>
+
+                    <p
+                        data-es="Cada pedido se conversa según sus necesidades."
+                        data-en="Every order is discussed around your needs."
+                    >
+                        Cada pedido se conversa según sus necesidades.
+                    </p>
+
+                </article>
+
+
+                <article class="value-item">
+
+                    <span class="value-symbol" aria-hidden="true">
+                        ✧
+                    </span>
+
+                    <h3
+                        data-es="Visión internacional"
+                        data-en="International vision"
+                    >
+                        Visión internacional
+                    </h3>
+
+                    <p
+                        data-es="Rosas ecuatorianas para clientes locales y del mundo."
+                        data-en="Ecuadorian roses for local and international customers."
+                    >
+                        Rosas ecuatorianas para clientes locales y del mundo.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             COLECCIÓN MARIANE
+             FILTROS HORIZONTALES
+        ========================================== -->
+
+        <section
+            class="collection content-panel"
+            id="coleccion"
+        >
+
+            <!-- ENCABEZADO DE LA COLECCIÓN -->
+
+            <div class="collection-topline reveal">
+
+                <div class="collection-title">
+
+                    <p
+                        class="eyebrow"
+                        data-es="COLECCIÓN"
+                        data-en="COLLECTION"
+                    >
+                        COLECCIÓN
+                    </p>
+
+                    <h2>
+                        MARIANE
+                    </h2>
+
+                    <p
+                        class="collection-subtitle"
+                        data-es="ROSES OF VOLCANO · ROSAS ECUATORIANAS"
+                        data-en="ROSES OF VOLCANO · ECUADORIAN ROSES"
+                    >
+                        ROSES OF VOLCANO · ROSAS ECUATORIANAS
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="#productGrid"
+                    class="collection-view-all"
+                    data-es="VER COLECCIÓN"
+                    data-en="VIEW COLLECTION"
+                >
+                    VER COLECCIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+
+           
+            <!-- FILTROS HORIZONTALES -->
+            <div
+    class="collection-filter-bar"
+    id="catalogFilters"
+    aria-label="Filtros de la colección"
+>
+
+                <!-- FILTRO DE COLOR -->
+
+                <label class="filter-field">
+
+                    <span data-es="COLOR" data-en="COLOR">
+                        COLOR
+                    </span>
+
+                    <select id="filterColor">
+
+                        <option value="all" data-es="Todos los colores" data-en="All colors">
+                            Todos los colores
+                        </option>
+
+                        <option value="red" data-es="Rojo" data-en="Red">
+                            Rojo
+                        </option>
+
+                        <option value="dark-red" data-es="Rojo oscuro" data-en="Dark red">
+                            Rojo oscuro
+                        </option>
+
+                        <option value="pink" data-es="Rosado" data-en="Pink">
+                            Rosado
+                        </option>
+
+                        <option value="fuchsia" data-es="Fucsia" data-en="Fuchsia">
+                            Fucsia
+                        </option>
+
+                        <option value="white" data-es="Blanco" data-en="White">
+                            Blanco
+                        </option>
+
+                        <option value="cream" data-es="Crema" data-en="Cream">
+                            Crema
+                        </option>
+
+                        <option value="yellow" data-es="Amarillo" data-en="Yellow">
+                            Amarillo
+                        </option>
+
+                        <option value="orange" data-es="Naranja" data-en="Orange">
+                            Naranja
+                        </option>
+
+                        <option value="peach" data-es="Durazno" data-en="Peach">
+                            Durazno
+                        </option>
+
+                        <option value="pending" data-es="Por definir" data-en="To be defined">
+                            Por definir
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <!-- FILTRO DE APERTURA -->
+
+                <label class="filter-field">
+
+                    <span data-es="APERTURA" data-en="BLOOM OPENING">
+                        APERTURA
+                    </span>
+
+                    <select id="filterOpening">
+
+                        <option value="all" data-es="Todas" data-en="All">
+                            Todas
+                        </option>
+
+                        <option value="pending" data-es="Por confirmar" data-en="To be confirmed">
+                            Por confirmar
+                        </option>
+
+                        <option value="closed" data-es="Cerrada" data-en="Closed">
+                            Cerrada
+                        </option>
+
+                        <option value="medium" data-es="Media" data-en="Medium">
+                            Media
+                        </option>
+
+                        <option value="open" data-es="Abierta" data-en="Open">
+                            Abierta
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <!-- FILTRO DE VIDA EN FLORERO -->
+
+                <label class="filter-field">
+
+                    <span data-es="VIDA EN FLORERO" data-en="VASE LIFE">
+                        VIDA EN FLORERO
+                    </span>
+
+                    <select id="filterVaseLife">
+
+                        <option value="all" data-es="Todas" data-en="All">
+                            Todas
+                        </option>
+
+                        <option value="pending" data-es="Por confirmar" data-en="To be confirmed">
+                            Por confirmar
+                        </option>
+
+                        <option value="7-10" data-es="7 a 10 días" data-en="7 to 10 days">
+                            7 a 10 días
+                        </option>
+
+                        <option value="11-14" data-es="11 a 14 días" data-en="11 to 14 days">
+                            11 a 14 días
+                        </option>
+
+                        <option value="15-plus" data-es="15 días o más" data-en="15 days or more">
+                            15 días o más
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <!-- FILTRO DE CATEGORÍA -->
+
+                <label class="filter-field">
+
+                    <span data-es="CATEGORÍA" data-en="CATEGORY">
+                        CATEGORÍA
+                    </span>
+
+                    <select id="filterCategory">
+
+                        <option value="all" data-es="Todas" data-en="All">
+                            Todas
+                        </option>
+
+                        <option value="red" data-es="Rojas" data-en="Red roses">
+                            Rojas
+                        </option>
+
+                        <option value="pink" data-es="Rosadas" data-en="Pink roses">
+                            Rosadas
+                        </option>
+
+                        <option value="white" data-es="Blancas" data-en="White roses">
+                            Blancas
+                        </option>
+
+                        <option value="yellow" data-es="Amarillas" data-en="Yellow roses">
+                            Amarillas
+                        </option>
+
+                        <option value="other" data-es="Otros tonos" data-en="Other tones">
+                            Otros tonos
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <!-- LIMPIAR FILTROS -->
+
+                <button
+                    type="button"
+                    class="clear-filters"
+                    id="clearFilters"
+                    data-es="LIMPIAR"
+                    data-en="CLEAR"
+                >
+                    LIMPIAR
+                </button>
+
+            </div>
+
+
+
+            <!-- INFORMACIÓN DEL CATÁLOGO -->
+
+            <div class="catalog-information reveal">
+
+                <span
+                    class="catalog-count"
+                    id="productCount"
+                >
+                    19 variedades
+                </span>
+
+                <span
+                    class="catalog-note"
+                    data-es="Selección floral MARIANE · Consulta disponibilidad"
+                    data-en="MARIANE floral selection · Ask about availability"
+                >
+                    Selección floral MARIANE · Consulta disponibilidad
+                </span>
+
+            </div>
+
+
+            <!-- TARJETAS GENERADAS POR JAVASCRIPT -->
+
+            <div
+                class="product-grid"
+                id="productGrid"
+                aria-live="polite"
+            ></div>
+
+
+            
+
+        </section>
+
+
+        
+
+        <!-- =========================================
+             CALIDAD Y FRESCURA MARIANE
+        ========================================== -->
+
+        <section
+            class="quality-section content-panel reveal"
+            id="calidad"
+        >
+<div class="quality-image">
+
+    <img
+        src="./assets/images/compromiso-mariane.png"
+        alt="Rosas de MARIANE que representan nuestro compromiso con la calidad"
+        loading="lazy"
+    >
+
+    <div class="quality-image-caption">
+        MARIANE · ROSES OF VOLCANO
+    </div>
+
+</div>
+
+            <div class="quality-content">
+
+                <p
+                    class="eyebrow"
+                    data-es="NUESTRO COMPROMISO"
+                    data-en="OUR COMMITMENT"
+                >
+                    NUESTRO COMPROMISO
+                </p>
+
+
+                <h2
+                    data-es="La belleza comienza con la <i>calidad</i>"
+                    data-en="Beauty begins with <i>quality</i>"
+                >
+                    La belleza comienza con la <i>calidad</i>
+                </h2>
+
+
+                <p
+                    class="quality-description"
+                    data-es="Cada rosa merece una presentación que refleje su belleza natural. En MARIANE valoramos la frescura, la armonía de los colores y la atención a cada detalle."
+                    data-en="Every rose deserves a presentation that reflects its natural beauty. At MARIANE, we value freshness, color harmony and attention to every detail."
+                >
+                    Cada rosa merece una presentación que refleje
+                    su belleza natural. En MARIANE valoramos la frescura,
+                    la armonía de los colores y la atención a cada detalle.
+                </p>
+
+
+                <div class="quality-points">
+
+                    <div class="quality-point">
+
+                        <span>01</span>
+
+                        <div>
+
+                            <h3
+                                data-es="Frescura floral"
+                                data-en="Floral freshness"
+                            >
+                                Frescura floral
+                            </h3>
+
+                            <p
+                                data-es="La belleza de las rosas comienza con su apariencia y cuidado."
+                                data-en="The beauty of roses begins with their appearance and care."
+                            >
+                                La belleza de las rosas comienza
+                                con su apariencia y cuidado.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="quality-point">
+
+                        <span>02</span>
+
+                        <div>
+
+                            <h3
+                                data-es="Selección de variedades"
+                                data-en="Variety selection"
+                            >
+                                Selección de variedades
+                            </h3>
+
+                            <p
+                                data-es="Distintos colores y variedades para diferentes ocasiones."
+                                data-en="Different colors and varieties for different occasions."
+                            >
+                                Distintos colores y variedades
+                                para diferentes ocasiones.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="quality-point">
+
+                        <span>03</span>
+
+                        <div>
+
+                            <h3
+                                data-es="Atención personalizada"
+                                data-en="Personal attention"
+                            >
+                                Atención personalizada
+                            </h3>
+
+                            <p
+                                data-es="Cada solicitud se atiende según las necesidades del cliente."
+                                data-en="Every inquiry is handled according to the customer's needs."
+                            >
+                                Cada solicitud se atiende según
+                                las necesidades del cliente.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="#contacto"
+                    class="gold-button quality-button"
+                    data-es="Consultar por nuestras rosas"
+                    data-en="Ask about our roses"
+                >
+                    Consultar por nuestras rosas <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PEDIDOS MINORISTAS Y MAYORISTAS
+        ========================================== -->
+
+        <section
+            class="order-options content-panel reveal"
+            id="pedidos"
+        >
+
+            <!-- PEDIDO MINORISTA -->
+
+            <article class="order-option">
+
+                <p
+                    class="eyebrow"
+                    data-es="PARA DISFRUTAR Y REGALAR"
+                    data-en="FOR GIFTING AND ENJOYING"
+                >
+                    PARA DISFRUTAR Y REGALAR
+                </p>
+
+
+                <h2
+                    data-es="Una selección <i>especial</i>"
+                    data-en="A <i>special</i> selection"
+                >
+                    Una selección <i>especial</i>
+                </h2>
+
+
+                <p
+                    data-es="Elija sus tonos favoritos y prepare un pedido personalizado. Le contactaremos para confirmar los detalles."
+                    data-en="Choose your favorite colors and prepare a personalized order. We will contact you to confirm the details."
+                >
+                    Elija sus tonos favoritos y prepare un pedido
+                    personalizado. Le contactaremos para confirmar
+                    los detalles.
+                </p>
+
+
+                <button
+                    class="outline-button"
+                    id="retailStart"
+                    type="button"
+                    data-es="Preparar mi pedido"
+                    data-en="Prepare my order"
+                >
+                    Preparar mi pedido
+                    <span>↗</span>
+                </button>
+
+            </article>
+
+
+            <!-- PEDIDO MAYORISTA -->
+
+            <article
+                class="order-option wholesale-option"
+                id="exportaciones"
+            >
+
+                <p
+                    class="eyebrow"
+                    data-es="PARA FLORISTAS Y DISTRIBUIDORES"
+                    data-en="FOR FLORISTS AND DISTRIBUTORS"
+                >
+                    PARA FLORISTAS Y DISTRIBUIDORES
+                </p>
+
+
+                <h2
+                    data-es="Rosas para <i>llegar más lejos</i>"
+                    data-en="Roses to <i>reach further</i>"
+                >
+                    Rosas para <i>llegar más lejos</i>
+                </h2>
+
+
+                <p
+                    data-es="Cuéntenos sobre su mercado, los tonos que busca y el volumen estimado. Preparamos una propuesta según sus necesidades."
+                    data-en="Tell us about your market, preferred colors and estimated volume. We prepare a proposal based on your needs."
+                >
+                    Cuéntenos sobre su mercado, los tonos que busca
+                    y el volumen estimado. Preparamos una propuesta
+                    según sus necesidades.
+                </p>
+
+
+                <a
+                    class="outline-button"
+                    href="#contacto"
+                    data-es="Solicitar cotización"
+                    data-en="Request a quotation"
+                >
+                    Solicitar cotización
+                    <span>↗</span>
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- =========================================
+             HISTORIA DE MARIANE
+        ========================================== -->
+
+        <section
+            class="story content-panel reveal"
+            id="historia"
+        >
+
+            <div class="story-image-wrap">
+
+                <img
+                    src="https://images.unsplash.com/photo-1581941445964-cf33b7328966?auto=format&fit=crop&w=1200&q=85"
+                    alt="Rosas rosadas en primer plano"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <div class="story-copy">
+
+                <p
+                    class="eyebrow"
+                    data-es="LA ESENCIA DE MARIANE"
+                    data-en="THE ESSENCE OF MARIANE"
+                >
+                    LA ESENCIA DE MARIANE
+                </p>
+
+
+                <h2
+                    data-es="Cada rosa cuenta una <i>historia</i>"
+                    data-en="Every rose tells a <i>story</i>"
+                >
+                    Cada rosa cuenta una <i>historia</i>
+                </h2>
+
+
+                <p
+                    data-es="MARIANE Roses of Volcano — floral nace para celebrar la belleza de las rosas. Acercamos una selección cuidada a personas, floristas y empresas que buscan flores con presencia y personalidad."
+                    data-en="MARIANE Roses of Volcano — floral was created to celebrate the beauty of roses. We bring a thoughtful selection to people, florists and businesses looking for flowers with presence and character."
+                >
+                    MARIANE Roses of Volcano — floral nace para celebrar
+                    la belleza de las rosas. Acercamos una selección cuidada
+                    a personas, floristas y empresas que buscan flores
+                    con presencia y personalidad.
+                </p>
+
+
+                <p
+                    class="story-note"
+                    data-es="Una marca floral ecuatoriana con vocación internacional."
+                    data-en="An Ecuadorian floral brand with an international outlook."
+                >
+                    Una marca floral ecuatoriana con vocación internacional.
+                </p>
+
+            </div>
+
+        </section>
+
+
+       
+<!-- =========================================
+     CONTACTO MARIANE
+========================================== -->
+
+<section class="mariane-contact content-panel" id="contacto">
+
+    <!-- ENCABEZADO -->
+
+    <div class="mariane-contact-heading">
+
+        <p class="eyebrow"
+           data-es="CONTACTO"
+           data-en="CONTACT">
+            CONTACTO
+        </p>
+
+        <h2 data-es="Contáctanos"
+            data-en="Get in touch">
+            Contáctanos
+        </h2>
+
+        <p
+            data-es="Nos encantará conocer sus necesidades y acompañarle en la elección de nuestras rosas ecuatorianas."
+            data-en="We would love to learn about your needs and help you discover our Ecuadorian roses.">
+            Nos encantará conocer sus necesidades y acompañarle
+            en la elección de nuestras rosas ecuatorianas.
+        </p>
+
+        <div class="contact-heading-divider">
+            <span></span>
+            <i>✦</i>
+            <span></span>
+        </div>
+
+    </div>
+
+
+    <!-- FORMULARIO -->
+
+    <form class="mariane-contact-form"
+          id="quoteForm">
+
+        <div class="contact-form-title">
+
+            <span data-es="ATENCIÓN COMERCIAL MARIANE"
+                  data-en="MARIANE BUSINESS INQUIRIES">
+                ATENCIÓN COMERCIAL MARIANE
+            </span>
+
+            <h3
+                data-es="Cuéntenos sobre usted"
+                data-en="Tell us about yourself">
+                Cuéntenos sobre usted
+            </h3>
+
+            <p
+                data-es="Complete los siguientes datos para que podamos conocer su solicitud."
+                data-en="Complete the following details so we can understand your inquiry.">
+                Complete los siguientes datos para que podamos conocer su solicitud.
+            </p>
+
+        </div>
+
+
+        <!-- UBICACIÓN Y PERFIL -->
+
+        <div class="contact-select-grid">
+
+            <label class="contact-field">
+
+                <span
+                    data-es="ME ENCUENTRO EN"
+                    data-en="I AM LOCATED IN">
+                    ME ENCUENTRO EN
+                </span>
+
+                <select name="country" required>
+
+                    <option value=""
+                        data-es="Seleccione su ubicación"
+                        data-en="Select your location">
+                        Seleccione su ubicación
+                    </option>
+
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Canadá">Canadá</option>
+                    <option value="Estados Unidos">Estados Unidos</option>
+                    <option value="Europa">Europa</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Asia">Asia</option>
+
+                    <option value="Otros"
+                        data-es="Otros"
+                        data-en="Other">
+                        Otros
+                    </option>
+
+                </select>
+
+            </label>
+
+
+            <label class="contact-field">
+
+                <span
+                    data-es="ESTOY INTERESADO EN"
+                    data-en="I AM INTERESTED AS">
+                    ESTOY INTERESADO EN
+                </span>
+
+                <select name="buyerType" required>
+
+                    <option value=""
+                        data-es="Seleccione su perfil"
+                        data-en="Select your profile">
+                        Seleccione su perfil
+                    </option>
+
+                    <option value="Finca / Productor"
+                        data-es="Finca / Productor"
+                        data-en="Farm / Grower">
+                        Finca / Productor
+                    </option>
+
+                    <option value="Importador"
+                        data-es="Importador"
+                        data-en="Importer">
+                        Importador
+                    </option>
+
+                    <option value="Intermediario"
+                        data-es="Intermediario"
+                        data-en="Broker">
+                        Intermediario
+                    </option>
+
+                    <option value="Mayorista"
+                        data-es="Mayorista"
+                        data-en="Wholesaler">
+                        Mayorista
+                    </option>
+
+                    <option value="Florista"
+                        data-es="Florista"
+                        data-en="Florist">
+                        Florista
+                    </option>
+
+                    <option value="Organizador de eventos"
+                        data-es="Organizador de eventos"
+                        data-en="Event planner">
+                        Organizador de eventos
+                    </option>
+
+                    <option value="Mercado masivo"
+                        data-es="Mercado masivo"
+                        data-en="Mass market">
+                        Mercado masivo
+                    </option>
+
+                    <option value="Diseñador floral"
+                        data-es="Diseñador floral"
+                        data-en="Floral designer">
+                        Diseñador floral
+                    </option>
+
+                    <option value="Proveedor"
+                        data-es="Proveedor"
+                        data-en="Supplier">
+                        Proveedor
+                    </option>
+
+                    <option value="Medios de comunicación"
+                        data-es="Medios de comunicación"
+                        data-en="Media">
+                        Medios de comunicación
+                    </option>
+
+                    <option value="Cliente final"
+                        data-es="Cliente final"
+                        data-en="Final consumer">
+                        Cliente final
+                    </option>
+
+                </select>
+
+            </label>
+
+        </div>
+
+
+        <!-- DATOS PERSONALES -->
+
+        <div class="contact-form-grid">
+
+            <label class="contact-field">
+
+                <span
+                    data-es="NOMBRE COMPLETO *"
+                    data-en="FULL NAME *">
+                    NOMBRE COMPLETO *
+                </span>
+
+                <input
+                    type="text"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    placeholder="Su nombre completo">
+            </label>
+
+
+            <label class="contact-field">
+
+                <span
+                    data-es="CORREO ELECTRÓNICO *"
+                    data-en="EMAIL ADDRESS *">
+                    CORREO ELECTRÓNICO *
+                </span>
+
+                <input
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                    placeholder="nombre@correo.com">
+            </label>
+
+
+            <label class="contact-field">
+
+                <span
+                    data-es="EMPRESA"
+                    data-en="COMPANY">
+                    EMPRESA
+                </span>
+
+                <input
+                    type="text"
+                    name="company"
+                    autocomplete="organization"
+                    placeholder="Nombre de su empresa">
+            </label>
+
+
+            <label class="contact-field">
+
+                <span
+                    data-es="VOLUMEN ESTIMADO"
+                    data-en="ESTIMATED VOLUME">
+                    VOLUMEN ESTIMADO
+                </span>
+
+                <input
+                    type="text"
+                    name="volume"
+                    placeholder="Ej. 500 tallos">
+            </label>
+
+        </div>
+
+
+        <!-- VARIEDADES DE INTERÉS -->
+
+        <label class="contact-field contact-field-full">
+
+            <span
+                data-es="ROSAS O VARIEDADES DE INTERÉS"
+                data-en="ROSES OR VARIETIES OF INTEREST">
+                ROSAS O VARIEDADES DE INTERÉS
+            </span>
+
+            <input
+                type="text"
+                name="interest"
+                placeholder="Ej. Freedom, Brighton, rosas rosadas...">
+
+        </label>
+
+
+        <!-- MENSAJE -->
+
+        <label class="contact-field contact-field-full">
+
+            <span
+                data-es="MENSAJE"
+                data-en="MESSAGE">
+                MENSAJE
+            </span>
+
+            <textarea
+                name="message"
+                rows="5"
+                placeholder="Cuéntenos cómo podemos ayudarle..."></textarea>
+
+        </label>
+
+
+        <!-- ENVÍO -->
+
+        <button class="mariane-contact-submit" type="submit">
+
+            <span
+                data-es="ENVIAR SOLICITUD"
+                data-en="SEND INQUIRY">
+                ENVIAR SOLICITUD
+            </span>
+
+            <span>↗</span>
+
+        </button>
+
+
+        <p class="contact-legal"
+           data-es="Sus datos se utilizan para preparar y atender su solicitud comercial. Este formulario de demostración no envía información a un servidor."
+           data-en="Your details are used to prepare and handle your business inquiry. This demonstration form does not send information to a server.">
+            Sus datos se utilizan para preparar y atender su solicitud comercial.
+            Este formulario de demostración no envía información a un servidor.
+        </p>
+
+
+        <!-- RESULTADO DEL FORMULARIO -->
+
+        <div
+            class="form-result"
+            id="formResult"
+            role="status"
+            aria-live="polite"
+            hidden>
+        </div>
+
+    </form>
+
+
+    <!-- INFORMACIÓN COMERCIAL -->
+
+    <div class="contact-information-grid">
+
+        <article class="contact-information-card">
+
+            <span class="contact-information-number">01</span>
+
+            <p class="eyebrow"
+               data-es="NUESTRA COLECCIÓN"
+               data-en="OUR COLLECTION">
+                NUESTRA COLECCIÓN
+            </p>
+
+            <h3
+                data-es="Adquiera rosas MARIANE"
+                data-en="Acquire MARIANE roses">
+                Adquiera rosas MARIANE
+            </h3>
+
+            <p
+                data-es="¿Está interesado en nuestras rosas? Comparta sus preferencias de color, variedades y volumen estimado. Nuestro equipo podrá atender su solicitud y conversar sobre disponibilidad y condiciones comerciales."
+                data-en="Interested in our roses? Share your preferred colors, varieties and estimated volume. Our team can review your inquiry and discuss availability and commercial terms.">
+                ¿Está interesado en nuestras rosas? Comparta sus preferencias
+                de color, variedades y volumen estimado. Nuestro equipo podrá
+                atender su solicitud y conversar sobre disponibilidad
+                y condiciones comerciales.
+            </p>
+
+            <a href="#coleccion"
+               data-es="EXPLORAR VARIEDADES ↗"
+               data-en="EXPLORE VARIETIES ↗">
+                EXPLORAR VARIEDADES ↗
+            </a>
+
+        </article>
+
+
+        <article class="contact-information-card">
+
+            <span class="contact-information-number">02</span>
+
+            <p class="eyebrow"
+               data-es="COLABORACIONES"
+               data-en="COLLABORATIONS">
+                COLABORACIONES
+            </p>
+
+            <h3
+                data-es="Conecte con MARIANE como florista"
+                data-en="Connect with MARIANE as a florist">
+                Conecte con MARIANE como florista
+            </h3>
+
+            <p
+                data-es="Si trabaja en diseño floral, crea arreglos o comercializa flores, nos encantará conocer su actividad y explorar oportunidades de colaboración."
+                data-en="If you work in floral design, create arrangements or sell flowers, we would love to learn about your work and explore collaboration opportunities.">
+                Si trabaja en diseño floral, crea arreglos o comercializa
+                flores, nos encantará conocer su actividad y explorar
+                oportunidades de colaboración.
+            </p>
+
+            <a href="https://wa.me/593988897966"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-es="CONVERSAR CON MARIANE ↗"
+               data-en="CONTACT MARIANE ↗">
+                CONVERSAR CON MARIANE ↗
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+    
+<!-- =============================================
+     PIE DE PÁGINA MARIANE
+============================================== -->
+
+<footer class="site-footer mariane-footer">
+
+    <!-- INVITACIÓN A DISTRIBUIDORES -->
+
+    <div class="footer-distributor">
+
+        <div class="footer-distributor-content">
+
+            <p class="footer-overline"
+               data-es="CREZCAMOS JUNTOS"
+               data-en="LET'S GROW TOGETHER">
+                CREZCAMOS JUNTOS
+            </p>
+
+            <h2
+                data-es="Conviértete en distribuidor MARIANE"
+                data-en="Become a MARIANE distributor">
+                Conviértete en distribuidor MARIANE
+            </h2>
+
+            <p
+                data-es="¿Te interesa comercializar nuestras rosas ecuatorianas? Nos encantará conocer tu proyecto y conversar sobre posibles oportunidades de colaboración."
+                data-en="Interested in distributing our Ecuadorian roses? We would love to learn about your business and discuss potential collaboration opportunities.">
+                ¿Te interesa comercializar nuestras rosas ecuatorianas?
+                Nos encantará conocer tu proyecto y conversar sobre
+                posibles oportunidades de colaboración.
+            </p>
+
+        </div>
+
+        <a href="#contacto" class="footer-distributor-button">
+
+            <span
+                data-es="SOLICITAR INFORMACIÓN"
+                data-en="REQUEST INFORMATION">
+                SOLICITAR INFORMACIÓN
+            </span>
+
+            <span>↗</span>
+
+        </a>
+
+    </div>
+
+
+    <!-- CONTENIDO PRINCIPAL DEL FOOTER -->
+
+    <div class="footer-main">
+
+        <!-- IDENTIDAD MARIANE -->
+
+        <div class="footer-brand-block">
+
+            <img
+                src="./logo-mariane.png"
+                alt="MARIANE Roses of Volcano — floral"
+                class="footer-logo original-logo"
+            >
+
+            <div class="logo-fallback footer-logo-fallback" hidden>
+
+                <span class="fallback-name">
+                    MARIANE
+                </span>
+
+                <span class="fallback-subtitle">
+                    Roses of Volcano — floral
+                </span>
+
+            </div>
+
+            <p
+                data-es="La belleza de las rosas ecuatorianas, compartida con el mundo."
+                data-en="The beauty of Ecuadorian roses, shared with the world.">
+                La belleza de las rosas ecuatorianas,
+                compartida con el mundo.
+            </p>
+
+            <div class="footer-contact-details">
+
+                <a href="mailto:marianacabascango@hotmail.com">
+                    <span>✉</span>
+                    marianacabascango@hotmail.com
+                </a>
+
+                <a href="https://wa.me/593988897966"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>◉</span>
+                    +593 988 897 966
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTACTO -->
+
+        <div class="footer-column">
+
+            <h3
+                data-es="Contáctanos"
+                data-en="Contact us">
+                Contáctanos
+            </h3>
+
+            <a href="#contacto"
+               data-es="Conecta con nosotros"
+               data-en="Get in touch">
+                Conecta con nosotros
+            </a>
+
+            <a href="#pedidos"
+               data-es="Pedidos y cotizaciones"
+               data-en="Orders and quotations">
+                Pedidos y cotizaciones
+            </a>
+
+            <a href="https://wa.me/593988897966"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-es="Atención por WhatsApp"
+               data-en="WhatsApp support">
+                Atención por WhatsApp
+            </a>
+
+            <a href="mailto:marianacabascango@hotmail.com"
+               data-es="Correo electrónico"
+               data-en="Email">
+                Correo electrónico
+            </a>
+
+        </div>
+
+
+        <!-- COMPAÑÍA -->
+
+        <div class="footer-column">
+
+            <h3
+                data-es="Compañía"
+                data-en="Company">
+                Compañía
+            </h3>
+
+            <a href="#historia"
+               data-es="Nuestra historia"
+               data-en="Our story">
+                Nuestra historia
+            </a>
+
+            <a href="#inspiracion"
+               data-es="Inspiración floral"
+               data-en="Floral inspiration">
+                Inspiración floral
+            </a>
+
+            <a href="#calidad"
+               data-es="Nuestro compromiso"
+               data-en="Our commitment">
+                Nuestro compromiso
+            </a>
+
+            <a href="#inicio"
+               data-es="Nuestra identidad"
+               data-en="Our identity">
+                Nuestra identidad
+            </a>
+
+        </div>
+
+
+        <!-- COLECCIÓN -->
+
+        <div class="footer-column">
+
+            <h3
+                data-es="Nuestras rosas"
+                data-en="Our roses">
+                Nuestras rosas
+            </h3>
+
+            <a href="#coleccion"
+               data-es="Ver colección"
+               data-en="View collection">
+                Ver colección
+            </a>
+
+            <a href="#pedidos"
+               data-es="Venta minorista"
+               data-en="Retail">
+                Venta minorista
+            </a>
+
+            <a href="#exportaciones"
+               data-es="Venta mayorista"
+               data-en="Wholesale">
+                Venta mayorista
+            </a>
+
+            <a href="#contacto"
+               data-es="Distribución"
+               data-en="Distribution">
+                Distribución
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FRANJA INFERIOR -->
+
+    <div class="footer-bottom">
+
+        <span>
+            © <span id="year"></span>
+            MARIANE Roses of Volcano — floral
+        </span>
+
+        <span
+            data-es="Desde Ecuador con distinción"
+            data-en="From Ecuador with distinction">
+            Desde Ecuador con distinción
+        </span>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- =============================================
+         CARRITO
+    ============================================== -->
+
+    <div
+        class="cart-backdrop"
+        id="cartBackdrop"
+    ></div>
+
+
+    <aside
+        class="cart-drawer"
+        id="cartDrawer"
+        aria-label="Mi pedido"
+        aria-hidden="true"
+    >
+
+        <!-- ENCABEZADO DEL CARRITO -->
+
+        <div class="cart-head">
+
+            <div>
+
+                <p
+                    class="eyebrow"
+                    data-es="SU SELECCIÓN"
+                    data-en="YOUR SELECTION"
+                >
+                    SU SELECCIÓN
+                </p>
+
+                <h2
+                    data-es="Mi pedido"
+                    data-en="My order"
+                >
+                    Mi pedido
+                </h2>
+
+            </div>
+
+
+            <button
+                class="close-cart"
+                id="closeCart"
+                type="button"
+                aria-label="Cerrar pedido"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCTOS AGREGADOS -->
+
+        <div
+            class="cart-items"
+            id="cartItems"
+        ></div>
+
+
+        <!-- CARRITO VACÍO -->
+
+        <div
+            class="cart-empty"
+            id="cartEmpty"
+        >
+
+            <span>♡</span>
+
+            <p
+                data-es="Todavía no ha agregado rosas a su selección."
+                data-en="You have not added any roses to your selection yet."
+            >
+                Todavía no ha agregado rosas a su selección.
+            </p>
+
+            <a
+                class="subtle-link"
+                href="#coleccion"
+                id="continueShopping"
+                data-es="Explorar colección →"
+                data-en="Explore collection →"
+            >
+                Explorar colección →
+            </a>
+
+        </div>
+
+
+        <!-- RESUMEN DEL CARRITO -->
+
+        <div
+            class="cart-footer"
+            id="cartFooter"
+            hidden
+        >
+
+            <label class="cart-type-label">
+
+                <span
+                    data-es="Tipo de pedido"
+                    data-en="Order type"
+                >
+                    Tipo de pedido
+                </span>
+
+                <select id="cartOrderType">
+
+                    <option
+                        value="Compra minorista"
+                        data-es="Minorista"
+                        data-en="Retail"
+                    >
+                        Minorista
+                    </option>
+
+                    <option
+                        value="Compra mayorista / exportación"
+                        data-es="Mayorista / exportación"
+                        data-en="Wholesale / export"
+                    >
+                        Mayorista / exportación
+                    </option>
+
+                </select>
+
+            </label>
+
+
+            <p
+                class="cart-note"
+                data-es="La disponibilidad, presentación y precio se confirman antes de aceptar el pedido."
+                data-en="Availability, presentation and price are confirmed before accepting the order."
+            >
+                La disponibilidad, presentación y precio se confirman
+                antes de aceptar el pedido.
+            </p>
+
+
+            <button
+                class="gold-button cart-submit"
+                id="prepareCart"
+                type="button"
+                data-es="Continuar con la solicitud"
+                data-en="Continue with inquiry"
+            >
+                Continuar con la solicitud
+            </button>
+
+
+            <p
+                class="cart-demo"
+                data-es="El carrito prepara una solicitud; no procesa pagos."
+                data-en="The cart prepares an inquiry; it does not process payments."
+            >
+                El carrito prepara una solicitud; no procesa pagos.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =============================================
+         NOTIFICACIONES
+    ============================================== -->
+
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- =============================================
+         BOTONES FLOTANTES DE CONTACTO
+    ============================================== -->
+
+    <!-- WHATSAPP MARIANE -->
+
+    <a
+        href="https://wa.me/593988897966?text=Hola%2C%20deseo%20informaci%C3%B3n%20sobre%20las%20rosas%20de%20MARIANE."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar a MARIANE por WhatsApp"
+        title="Contáctanos por WhatsApp"
+    >
+
+        <svg
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+        >
+
+            <path
+                fill="currentColor"
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.793.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.875 1.213 3.073c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.002-5.45 4.437-9.884 9.89-9.884 2.64.001 5.12 1.03 6.985 2.898a9.825 9.825 0 0 1 2.892 6.99c-.003 5.45-4.438 9.888-9.884 9.888m8.413-18.3A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.334.157 11.89c-.001 2.096.547 4.142 1.588 5.946L0 24l6.335-1.663a11.93 11.93 0 0 0 5.708 1.453h.005c6.554 0 11.89-5.335 11.893-11.89a11.82 11.82 0 0 0-3.477-8.418z"
+            />
+
+        </svg>
+
+    </a>
+
+
+    <!-- CORREO ELECTRÓNICO -->
+
+    <a
+        class="email-float"
+        href="mailto:marianacabascango@hotmail.com"
+        aria-label="Enviar correo a MARIANE"
+        title="Enviar correo electrónico"
+    >
+
+        <svg
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+        >
+
+            <rect
+                x="3"
+                y="5"
+                width="42"
+                height="38"
+                rx="9"
+                fill="#0876D1"
+            />
+
+            <rect
+                x="8"
+                y="12"
+                width="32"
+                height="24"
+                rx="3"
+                fill="#FFFFFF"
+            />
+
+            <path
+                d="M9 14L24 26L39 14"
+                fill="none"
+                stroke="#1685D5"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            />
+
+            <circle
+                cx="13"
+                cy="35"
+                r="9"
+                fill="#0756A5"
+            />
+
+            <text
+                x="13"
+                y="39"
+                font-size="12"
+                font-weight="bold"
+                text-anchor="middle"
+                fill="#FFFFFF"
+            >O</text>
+
+        </svg>
+
+    </a>
+
+</body>
+</html>
