@@ -3,9 +3,9 @@
 
     /* =========================================
        CATÁLOGO MARIANE
-       19 VARIEDADES
+       18 VARIEDADES
        COLECCIÓN I: 9 ROSAS
-       COLECCIÓN II: 10 ROSAS
+       COLECCIÓN II: 9 ROSAS
     ========================================= */
 
     const products = [
@@ -204,32 +204,81 @@
             image: "./imagenes-rosas/freedom.jpg",
             available: true
         },
-
-        ...Array.from({ length: 6 }, (_, index) => {
-            const number = index + 14;
-
-            return {
-                id: `flower-${number}`,
-                name: {
-                    es: `Variedad ${number}`,
-                    en: `Variety ${number}`
-                },
-                color: {
-                    es: "POR DEFINIR",
-                    en: "TO BE DEFINED"
-                },
-                category: "other",
-                description: {
-                    es: "Próximamente incorporaremos una nueva variedad.",
-                    en: "A new variety will be added soon."
-                },
-                stemLength: "Por confirmar",
-                budSize: "Por confirmar",
-                vaseLifeText: "Por confirmar",
-                image: "",
-                available: false
-            };
-        })
+        {
+            id: "frutteto",
+            name: { es: "Frutteto", en: "Frutteto" },
+            color: { es: "ROSADA BICOLOR", en: "BICOLOR PINK" },
+            category: "pink",
+            description: {
+                es: "Rosa bicolor de tono rosado claro y pétalos exteriores verde claro.",
+                en: "Bicolor rose with a light pink tone and pale green outer petals."
+            },
+            stemLength: "Por confirmar",
+            budSize: "Por confirmar",
+            vaseLifeText: "Por confirmar",
+            image: "./imagenes-rosas/frutteto.png",
+            available: true
+        },
+        {
+            id: "hot-explorer",
+            name: { es: "Hot Explorer", en: "Hot Explorer" },
+            color: { es: "ROSADO INTENSO", en: "HOT PINK" },
+            category: "pink",
+            description: {
+                es: "Rosa de color rosado intenso, con un botón amplio y una presencia llamativa.",
+                en: "Intense hot pink rose with a large bloom and a striking presence."
+            },
+            stemLength: "Por confirmar",
+            budSize: "Por confirmar",
+            vaseLifeText: "Por confirmar",
+            image: "./imagenes-rosas/hot-explorer.png",
+            available: true
+        },
+        {
+            id: "deep-purple",
+            name: { es: "Deep Purple", en: "Deep Purple" },
+            color: { es: "PÚRPURA", en: "PURPLE" },
+            category: "other",
+            description: {
+                es: "Rosa de tonalidad púrpura, elegante y distintiva.",
+                en: "Rose with an elegant and distinctive purple tone."
+            },
+            stemLength: "Por confirmar",
+            budSize: "Por confirmar",
+            vaseLifeText: "Por confirmar",
+            image: "./imagenes-rosas/deep-purple.png",
+            available: true
+        },
+        {
+            id: "sweet-unique",
+            name: { es: "Sweet Unique", en: "Sweet Unique" },
+            color: { es: "ROSADA", en: "PINK" },
+            category: "pink",
+            description: {
+                es: "Rosa rosada de apariencia delicada y elegante.",
+                en: "Pink rose with a delicate and elegant appearance."
+            },
+            stemLength: "Por confirmar",
+            budSize: "Por confirmar",
+            vaseLifeText: "Por confirmar",
+            image: "./imagenes-rosas/sweet-unique.png",
+            available: true
+        },
+        {
+            id: "vendela",
+            name: { es: "Vendela", en: "Vendela" },
+            color: { es: "BLANCA", en: "WHITE" },
+            category: "white",
+            description: {
+                es: "Rosa blanca de apariencia clásica y elegante.",
+                en: "Classic and elegant white rose."
+            },
+            stemLength: "Por confirmar",
+            budSize: "Por confirmar",
+            vaseLifeText: "Por confirmar",
+            image: "./imagenes-rosas/vendela.png",
+            available: true
+        }
     ];
 
     /* =========================================
@@ -253,7 +302,7 @@
                 es: "Segunda selección floral",
                 en: "Second floral selection"
             },
-            products: products.slice(9, 19)
+            products: products.slice(9, 18)
         }
     ];
 
@@ -277,6 +326,7 @@
         "AMARILLA": "yellow",
         "NARANJA": "orange",
         "DURAZNO": "peach",
+        "PÚRPURA": "other",
         "POR DEFINIR": "pending"
     };
 
@@ -377,8 +427,7 @@
         try {
             const response = await fetch(`${API_BASE_URL}/api/catalog`);
             const data = await response.json().catch(() => ({}));
-
-            if (!response.ok) {
+                        if (!response.ok) {
                 throw new Error(getApiErrorMessage(
                     data,
                     text("No se pudo cargar el catálogo comercial.", "The price catalogue could not be loaded.")
@@ -808,7 +857,7 @@
 
                         <div class="product-price-option">
                             <span>
-                                ${text("PRECIO POR RAMO", "PRICE PER BUNCH")}
+                                                            ${text("PRECIO POR RAMO", "PRICE PER BUNCH")}
                                 ${stemsPerBunch ? ` · ${stemsPerBunch} ${text("TALLOS", "STEMS")}` : ""}
                             </span>
                             <strong>${bunchPrice !== null ? formatMoney(bunchPrice) : text("Por confirmar", "To be confirmed")}</strong>
@@ -853,8 +902,8 @@
             previous.remove();
         }
 
-        const presentationImage =
-            product.presentationImage || `./imagenes-rosas/${product.id}-bonche.jpg`;
+      const presentationImage =
+    product.presentationImage || product.image;
 
         const stemPrice = getProductPrice(product.id, "stem");
         const bunchPrice = getProductPrice(product.id, "bunch");
@@ -958,8 +1007,9 @@
     ========================================= */
 
     function renderPagination() {
+        const lastCollectionPage = collectionDefinitions.length - 1;
         const previousDisabled = currentCollectionPage === 0;
-        const nextDisabled = currentCollectionPage === 1;
+        const nextDisabled = currentCollectionPage >= lastCollectionPage;
 
         return `
             <nav
@@ -981,7 +1031,7 @@
                 </button>
 
                 <span class="catalog-page-number" aria-live="polite">
-                    ${String(currentCollectionPage + 1).padStart(2, "0")}/02
+                    ${String(currentCollectionPage + 1).padStart(2, "0")}/${String(collectionDefinitions.length).padStart(2, "0")}
                 </span>
 
                 <button
@@ -1111,6 +1161,10 @@
             return;
         }
 
+        if (currentCollectionPage >= collectionDefinitions.length) {
+            currentCollectionPage = collectionDefinitions.length - 1;
+        }
+
         const activeCollection =
             collectionDefinitions[currentCollectionPage];
 
@@ -1181,7 +1235,7 @@
             opening: "all",
             vaseLife: "all",
             category: "all"
-                    };
+        };
 
         customFilterSelectors.forEach(selector => {
             const select = $(selector);
@@ -1226,8 +1280,7 @@
         const selected = $("#cartOrderType")?.value || "Compra minorista";
         return selected.toLowerCase().includes("mayorista") ? "wholesale" : "retail";
     }
-
-    function addToCart(productId, unitType = "stem") {
+        function addToCart(productId, unitType = "stem") {
         const product = products.find(item => item.id === productId);
         if (!product || !product.available || !product.image) {
             showToast(text(
@@ -1582,8 +1635,8 @@
 
             const message = error instanceof TypeError && error.message === "Failed to fetch"
                 ? text(
-                    "No se pudo conectar con el backend. Compruebe que FastAPI esté iniciado en http://127.0.0.1:8000 y que CORS permita el origen de Live Server.",
-                    "Could not connect to the backend. Check that FastAPI is running at http://127.0.0.1:8000 and that CORS allows the Live Server origin."
+                    "No se pudo conectar con el backend. Compruebe que FastAPI esté iniciado en http://127.0.0.1:8001 y que CORS permita el origen de Live Server.",
+                    "Could not connect to the backend. Check that FastAPI is running at http://127.0.0.1:8001 and that CORS allows the Live Server origin."
                 )
                 : error.message || text(
                     "No se pudo procesar el pedido. Inténtelo nuevamente.",
@@ -1645,8 +1698,7 @@
     ========================================= */
 
     let revealObserver = null;
-
-    function setupScrollReveal() {
+        function setupScrollReveal() {
         const elements = $$(".reveal:not(.is-visible)");
 
         if (!("IntersectionObserver" in window)) {
@@ -1680,7 +1732,7 @@
 
     function setupWelcome() {
         const welcome = $("#mfWelcomeScreen");
-                const enterButton = $("[data-mf-enter]");
+        const enterButton = $("[data-mf-enter]");
         const bloom = $("#mfTransitionFlower");
 
         if (!welcome || !enterButton) {
@@ -1702,9 +1754,7 @@
             window.setTimeout(() => {
                 welcome.remove();
                 bloom?.remove();
-
                 document.body.classList.remove("welcome-transitioning");
-
                 setupScrollReveal();
             }, 1000);
         });
@@ -1874,21 +1924,20 @@
     ========================================= */
 
     function bindEvents() {
-        // Abrir ficha al pulsar la fotografía.
+
         $("#productGrid")?.addEventListener("click", event => {
             const detail = event.target.closest("[data-product-detail]");
             if (detail) openProductDetail(detail.dataset.productDetail);
         });
 
-        // Abrir ficha con teclado.
         $("#productGrid")?.addEventListener("keydown", event => {
             const detail = event.target.closest("[data-product-detail]");
             if (!detail || !["Enter", " "].includes(event.key)) return;
+
             event.preventDefault();
             openProductDetail(detail.dataset.productDetail);
         });
 
-        // Filtros.
         customFilterSelectors.forEach(selector => {
             $(selector)?.addEventListener("change", setFilters);
         });
@@ -1896,22 +1945,26 @@
         $("#clearFilters")?.addEventListener("click", clearFilters);
 
         $("#productGrid")?.addEventListener("click", event => {
-            if (event.target.closest("[data-clear-filters]")) clearFilters();
+            if (event.target.closest("[data-clear-filters]")) {
+                clearFilters();
+            }
         });
 
-        // Navegación entre colecciones.
+        // Navegación de las dos colecciones.
         $("#productGrid")?.addEventListener("click", event => {
             const button = event.target.closest("[data-catalog-page]");
             if (!button || button.disabled) return;
 
-            const nextPage = currentCollectionPage + Number(button.dataset.catalogPage);
-            if (nextPage < 0 || nextPage > 1) return;
+            const nextPage =
+                currentCollectionPage + Number(button.dataset.catalogPage);
+
+            if (nextPage < 0 || nextPage >= collectionDefinitions.length) return;
 
             currentCollectionPage = nextPage;
             renderProducts();
         });
 
-        // Compatibilidad con filtros antiguos.
+        // Filtros antiguos.
         $("#filters")?.addEventListener("click", event => {
             const button = event.target.closest("[data-filter]");
             if (button) setFilter(button.dataset.filter);
@@ -1928,36 +1981,47 @@
             );
         });
 
-        // Cambiar cantidad o quitar una línea concreta del carrito.
+        // Modificar cantidades y eliminar productos.
         $("#cartItems")?.addEventListener("click", event => {
             const quantityButton = event.target.closest("[data-quantity]");
             const removeButton = event.target.closest("[data-remove-key]");
 
             if (quantityButton) {
-                const cartKey = decodeURIComponent(quantityButton.dataset.cartKey);
-                changeQuantity(cartKey, Number(quantityButton.dataset.quantity));
+                const cartKey = decodeURIComponent(
+                    quantityButton.dataset.cartKey
+                );
+
+                changeQuantity(
+                    cartKey,
+                    Number(quantityButton.dataset.quantity)
+                );
             }
 
             if (removeButton) {
-                const cartKey = decodeURIComponent(removeButton.dataset.removeKey);
+                const cartKey = decodeURIComponent(
+                    removeButton.dataset.removeKey
+                );
+
                 state.cart.delete(cartKey);
                 updateCart();
             }
         });
 
-        // Abrir, cerrar y enviar carrito.
+        // Carrito.
         $("#openCart")?.addEventListener("click", openCart);
         $("#closeCart")?.addEventListener("click", closeCart);
         $("#cartBackdrop")?.addEventListener("click", closeCart);
         $("#prepareCart")?.addEventListener("click", prepareCartRequest);
+
         $("#cartOrderType")?.addEventListener("change", updateCart);
 
-        // Formulario de contacto: el cliente elige WhatsApp o correo.
+        // Formulario de contacto.
         const quoteForm = $("#quoteForm");
 
         if (quoteForm) {
             quoteForm.addEventListener("submit", event => {
                 event.preventDefault();
+
                 if (!quoteForm.reportValidity()) return;
 
                 const data = new FormData(quoteForm);
@@ -1988,6 +2052,7 @@
                 result.replaceChildren();
 
                 const intro = document.createElement("p");
+
                 intro.textContent = isEnglish
                     ? "Your inquiry is ready. Choose how to contact MARIANE:"
                     : "Su solicitud está preparada. Elija cómo desea contactar con MARIANE:";
@@ -1999,18 +2064,21 @@
                 whatsappLink.href = whatsappUrl;
                 whatsappLink.target = "_blank";
                 whatsappLink.rel = "noopener noreferrer";
+
                 whatsappLink.textContent = isEnglish
                     ? "SEND BY WHATSAPP ↗"
                     : "ENVIAR POR WHATSAPP ↗";
 
                 const emailLink = document.createElement("a");
                 emailLink.href = emailUrl;
+
                 emailLink.textContent = isEnglish
                     ? "PREPARE EMAIL ↗"
                     : "PREPARAR CORREO ↗";
 
                 links.append(whatsappLink, emailLink);
                 result.append(intro, links);
+
                 result.scrollIntoView({
                     behavior: "smooth",
                     block: "nearest"
@@ -2023,7 +2091,7 @@
             setLanguage(state.language === "es" ? "en" : "es");
         });
 
-        // Pedido minorista: navegar a la colección.
+        // Ir al catálogo.
         $("#retailStart")?.addEventListener("click", () => {
             $("#coleccion")?.scrollIntoView({
                 behavior: "smooth",
@@ -2034,7 +2102,6 @@
         // Continuar comprando.
         $("#continueShopping")?.addEventListener("click", closeCart);
 
-        // Cerrar con Escape.
         document.addEventListener("keydown", event => {
             if (event.key === "Escape") {
                 closeCart();
